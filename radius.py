@@ -1,6 +1,6 @@
 
 if __name__== "__main__":
-    radius = 5
+    radius = 2
     area = 3.14 * radius * radius 
     circumferance = 2 * 3.14 * radius
 
